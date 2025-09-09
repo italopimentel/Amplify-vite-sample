@@ -8,4 +8,14 @@ export const auth = defineAuth({
   loginWith: {
     email: true,
   },
+  userAttributes: {
+    nickname: {
+      mutable : true,
+      required: true,
+    },
+    birthdate:{
+      mutable: true,
+      required: true
+    }
+  }
 });
